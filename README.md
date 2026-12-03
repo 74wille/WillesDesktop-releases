@@ -21,7 +21,7 @@
 
 - **Desktop widgets** — clock, calendar, weather, battery and quotes
 - **Economic calendar** — USD red-folder events with a live countdown
-- **Taskbar control** — auto-hide and tune the Windows taskbar
+- **Smart Dock** — a clean taskbar with apps, 64 widgets, jump lists and live previews
 - **Screenshots** — select, mark up with arrows, boxes, text or blur, and copy
 - **Clipboard history** — reopen anything you copied with a shortcut
 - **Color picker** — grab the color of any pixel on screen
